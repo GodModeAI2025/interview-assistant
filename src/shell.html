@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src '__HASH__' 'wasm-unsafe-eval' blob:; style-src 'unsafe-inline'; img-src data:; connect-src 'self'; worker-src blob:; media-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Gesprächsfragen auf Deutsch und Englisch üben, passende Beispiele aus den eigenen Unterlagen finden und nach dem Gespräch die nächste Runde vorbereiten.">
+  <link rel="icon" type="image/svg+xml" href="__LOGO__">
+  <title>Interviewstudio · Interview Assistant</title>
+  <style>__STYLE__</style>
+</head>
+<body>
+  <div id="app"><div class="boot" role="status">Interviewstudio wird geöffnet …</div></div>
+  <noscript><style>#app{display:none}</style><main class="boot">Bitte aktiviere JavaScript für das Interviewstudio.</main></noscript>
+  <dialog id="sheet" aria-labelledby="sheet-title"></dialog>
+  <dialog id="guard" aria-labelledby="guard-title" aria-describedby="guard-copy"></dialog>
+  <div id="toast" role="status" aria-atomic="true" hidden></div>
+  <div id="notice" role="status" class="sr"></div>
+  <div id="print" hidden></div>
+  <template id="licences">__LEGAL__</template>
+  <script type="application/octet-stream" id="pack-de">__DE__</script>
+  <script type="application/octet-stream" id="pack-en">__EN__</script>
+  <script>__SCRIPT__</script>
+</body>
+</html>

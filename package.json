@@ -1,0 +1,37 @@
+{
+  "name": "interview-assistant",
+  "version": "1.0.0",
+  "description": "Interviewstudio · Persönliche Gesprächsvorbereitung, Probeinterviews und Live-Hilfe als lokale HTML-Datei",
+  "private": true,
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=22.16"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "check": "node tools/build.mjs --check",
+    "start": "node tools/studio.mjs",
+    "test": "npm run check && node --test tests/*.test.mjs",
+    "qa": "node tests/run.mjs",
+    "format:check": "prettier --check 'src/*.js' src/style.css 'tools/*.mjs' 'tests/*.mjs'"
+  },
+  "dependencies": {
+    "@primer/octicons": "19.44.0",
+    "fflate": "0.8.4",
+    "lucide": "1.94.0",
+    "pdfjs-dist": "6.5.438",
+    "vosk-browser": "0.0.8"
+  },
+  "devDependencies": {
+    "axe-core": "4.14.1",
+    "esbuild": "0.28.2",
+    "playwright": "1.66.1",
+    "prettier": "3.10.3"
+  },
+  "overrides": {
+    "vosk-browser": {
+      "uuid": "11.1.1"
+    }
+  }
+}

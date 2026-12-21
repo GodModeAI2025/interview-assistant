@@ -1,0 +1,1943 @@
+{
+  "version": "1.0.0",
+  "datum": "2026-12-21",
+  "betriebssystem": "macOS 27.2.1",
+  "hinweis": "Synthetische Inhalte. Eigene Browserprofile. Reale Audiospur in Chrome aus einem separaten Testtab. Mikrofon virtuell. Systemstimme und Prompt API im Browser über Testdoubles. Apple-Modell über Apfel lokal ausgeführt.",
+  "aktionen": "Namen im Aktionsverteiler mit vertrauenswürdigem Klick. Nicht jede mögliche Instanz oder Plattformkombination. set-pack gibt es nur in der kompakten Ausgabe.",
+  "ausgaben": {
+    "Kompakt": {
+      "bytes": 6173191,
+      "sha256": "d265549402b3b3facb48e99be2183eed26906cd12cc87102d73c11dfb9016744",
+      "browser": {
+        "chromium": "159.0.8154.113",
+        "webkit": "27.2",
+        "firefox": "162.0.1"
+      },
+      "fälle": 77,
+      "prüfungen": 853,
+      "aktionen": 77,
+      "gemesseneKlicks": 1544,
+      "darstellung": {
+        "chromium": {
+          "axe": "4.14.1",
+          "axeZustände": 16,
+          "axeHinweise": {
+            "color-contrast": 4
+          },
+          "ansichten": 266,
+          "farbpaare": 43,
+          "basisMinimum": 5.798,
+          "seiten": 3,
+          "wellenkarten": 32,
+          "textfragmente": 156,
+          "kontrastMinimum": 4.848
+        },
+        "webkit": {
+          "axe": "4.14.1",
+          "axeZustände": 16,
+          "axeHinweise": {
+            "color-contrast": 4
+          },
+          "ansichten": 266,
+          "farbpaare": 41,
+          "basisMinimum": 5.798,
+          "wellenkarten": 32,
+          "textfragmente": 156,
+          "kontrastMinimum": 5.063
+        },
+        "firefox": {
+          "axe": "4.14.1",
+          "axeZustände": 16,
+          "axeHinweise": {
+            "color-contrast": 4
+          },
+          "ansichten": 266,
+          "farbpaare": 43,
+          "basisMinimum": 5.798,
+          "wellenkarten": 32,
+          "textfragmente": 156,
+          "kontrastMinimum": 5.649
+        }
+      },
+      "fallmatrix": {
+        "accessibility": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 2,
+            "klicks": 15
+          },
+          "webkit": {
+            "art": "file",
+            "prüfungen": 2,
+            "klicks": 15
+          },
+          "firefox": {
+            "art": "file",
+            "prüfungen": 2,
+            "klicks": 15
+          }
+        },
+        "apple": {
+          "chromium": {
+            "art": "http",
+            "prüfungen": 12,
+            "klicks": 20
+          },
+          "webkit": {
+            "art": "http",
+            "prüfungen": 12,
+            "klicks": 20
+          },
+          "firefox": {
+            "art": "http",
+            "prüfungen": 12,
+            "klicks": 20
+          }
+        },
+        "bank": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 12,
+            "klicks": 25
+          },
+          "webkit": {
+            "art": "file",
+            "prüfungen": 12,
+            "klicks": 25
+          },
+          "firefox": {
+            "art": "file",
+            "prüfungen": 12,
+            "klicks": 25
+          }
+        },
+        "coaching": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 16,
+            "klicks": 21
+          },
+          "webkit": {
+            "art": "file",
+            "prüfungen": 16,
+            "klicks": 21
+          },
+          "firefox": {
+            "art": "file",
+            "prüfungen": 16,
+            "klicks": 21
+          }
+        },
+        "conflict": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 9,
+            "klicks": 13
+          },
+          "webkit": {
+            "art": "file",
+            "prüfungen": 9,
+            "klicks": 13
+          },
+          "firefox": {
+            "art": "file",
+            "prüfungen": 9,
+            "klicks": 13
+          }
+        },
+        "contrast": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 3,
+            "klicks": 3
+          },
+          "webkit": {
+            "art": "file",
+            "prüfungen": 3,
+            "klicks": 3
+          },
+          "firefox": {
+            "art": "file",
+            "prüfungen": 3,
+            "klicks": 3
+          }
+        },
+        "data": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 12,
+            "klicks": 26
+          },
+          "webkit": {
+            "art": "file",
+            "prüfungen": 12,
+            "klicks": 26
+          },
+          "firefox": {
+            "art": "file",
+            "prüfungen": 12,
+            "klicks": 26
+          }
+        },
+        "drafts": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 5,
+            "klicks": 15
+          },
+          "webkit": {
+            "art": "file",
+            "prüfungen": 3,
+            "klicks": 7
+          },
+          "firefox": {
+            "art": "file",
+            "prüfungen": 3,
+            "klicks": 7
+          }
+        },
+        "examples": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 2,
+            "klicks": 3
+          },
+          "webkit": {
+            "art": "file",
+            "prüfungen": 2,
+            "klicks": 3
+          },
+          "firefox": {
+            "art": "file",
+            "prüfungen": 2,
+            "klicks": 3
+          }
+        },
+        "files": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 8,
+            "klicks": 14
+          },
+          "webkit": {
+            "art": "file",
+            "prüfungen": 8,
+            "klicks": 14
+          },
+          "firefox": {
+            "art": "file",
+            "prüfungen": 8,
+            "klicks": 14
+          }
+        },
+        "http": {
+          "chromium": {
+            "art": "http",
+            "prüfungen": 31,
+            "klicks": 35
+          },
+          "webkit": {
+            "art": "http",
+            "prüfungen": 31,
+            "klicks": 35
+          },
+          "firefox": {
+            "art": "http",
+            "prüfungen": 31,
+            "klicks": 35
+          }
+        },
+        "journey": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 31,
+            "klicks": 35
+          },
+          "webkit": {
+            "art": "file",
+            "prüfungen": 31,
+            "klicks": 35
+          },
+          "firefox": {
+            "art": "file",
+            "prüfungen": 31,
+            "klicks": 35
+          }
+        },
+        "keyboard": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 29,
+            "klicks": 17
+          },
+          "webkit": {
+            "art": "file",
+            "prüfungen": 29,
+            "klicks": 17
+          },
+          "firefox": {
+            "art": "file",
+            "prüfungen": 29,
+            "klicks": 17
+          }
+        },
+        "layout": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 6,
+            "klicks": 16
+          },
+          "webkit": {
+            "art": "file",
+            "prüfungen": 6,
+            "klicks": 16
+          },
+          "firefox": {
+            "art": "file",
+            "prüfungen": 6,
+            "klicks": 16
+          }
+        },
+        "live": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 11,
+            "klicks": 13
+          },
+          "webkit": {
+            "art": "file",
+            "prüfungen": 11,
+            "klicks": 13
+          },
+          "firefox": {
+            "art": "file",
+            "prüfungen": 11,
+            "klicks": 13
+          }
+        },
+        "liveAI": {
+          "chromium": {
+            "art": "http",
+            "prüfungen": 10,
+            "klicks": 15
+          }
+        },
+        "memoryOnly": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 3,
+            "klicks": 4
+          },
+          "webkit": {
+            "art": "file",
+            "prüfungen": 3,
+            "klicks": 4
+          },
+          "firefox": {
+            "art": "file",
+            "prüfungen": 3,
+            "klicks": 4
+          }
+        },
+        "mic": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 8,
+            "klicks": 11
+          }
+        },
+        "mobile": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 34,
+            "klicks": 112
+          },
+          "webkit": {
+            "art": "file",
+            "prüfungen": 34,
+            "klicks": 112
+          },
+          "firefox": {
+            "art": "file",
+            "prüfungen": 34,
+            "klicks": 112
+          }
+        },
+        "persistence": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 4,
+            "klicks": 7
+          },
+          "webkit": {
+            "art": "file",
+            "prüfungen": 3,
+            "klicks": 8
+          },
+          "firefox": {
+            "art": "file",
+            "prüfungen": 3,
+            "klicks": 8
+          }
+        },
+        "print": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 8,
+            "klicks": 6
+          },
+          "webkit": {
+            "art": "file",
+            "prüfungen": 6,
+            "klicks": 6
+          },
+          "firefox": {
+            "art": "file",
+            "prüfungen": 6,
+            "klicks": 6
+          }
+        },
+        "profiles": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 5,
+            "klicks": 11
+          },
+          "webkit": {
+            "art": "file",
+            "prüfungen": 5,
+            "klicks": 11
+          },
+          "firefox": {
+            "art": "file",
+            "prüfungen": 5,
+            "klicks": 11
+          }
+        },
+        "share": {
+          "chromium": {
+            "art": "http",
+            "prüfungen": 10,
+            "klicks": 18
+          }
+        },
+        "syncfile": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 7,
+            "klicks": 26
+          },
+          "webkit": {
+            "art": "file",
+            "prüfungen": 7,
+            "klicks": 26
+          },
+          "firefox": {
+            "art": "file",
+            "prüfungen": 7,
+            "klicks": 26
+          }
+        },
+        "syncweb": {
+          "chromium": {
+            "art": "http",
+            "prüfungen": 7,
+            "klicks": 26
+          },
+          "webkit": {
+            "art": "http",
+            "prüfungen": 7,
+            "klicks": 26
+          },
+          "firefox": {
+            "art": "http",
+            "prüfungen": 7,
+            "klicks": 26
+          }
+        },
+        "systemApis": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 10,
+            "klicks": 14
+          },
+          "webkit": {
+            "art": "file",
+            "prüfungen": 10,
+            "klicks": 14
+          },
+          "firefox": {
+            "art": "file",
+            "prüfungen": 10,
+            "klicks": 14
+          }
+        },
+        "tab": {
+          "chromium": {
+            "art": "http",
+            "prüfungen": 8,
+            "klicks": 13
+          }
+        },
+        "tabFile": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 8,
+            "klicks": 13
+          }
+        },
+        "voice": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 6,
+            "klicks": 19
+          },
+          "webkit": {
+            "art": "file",
+            "prüfungen": 6,
+            "klicks": 19
+          },
+          "firefox": {
+            "art": "file",
+            "prüfungen": 6,
+            "klicks": 19
+          }
+        }
+      },
+      "aktionenInFällen": {
+        "activate-browser": [
+          "systemApis"
+        ],
+        "activate-mac": [
+          "apple",
+          "liveAI"
+        ],
+        "backup": [
+          "apple",
+          "bank",
+          "conflict",
+          "data",
+          "drafts",
+          "files",
+          "http",
+          "journey",
+          "liveAI",
+          "memoryOnly",
+          "mobile",
+          "share",
+          "syncfile",
+          "syncweb",
+          "tab",
+          "tabFile",
+          "voice"
+        ],
+        "browser": [
+          "accessibility",
+          "keyboard",
+          "layout"
+        ],
+        "capture": [
+          "liveAI",
+          "mic",
+          "share",
+          "tab",
+          "tabFile",
+          "voice"
+        ],
+        "clear-history": [
+          "http",
+          "journey"
+        ],
+        "clear-search": [
+          "bank"
+        ],
+        "close": [
+          "apple",
+          "bank",
+          "conflict",
+          "data",
+          "drafts",
+          "files",
+          "http",
+          "journey",
+          "liveAI",
+          "mic",
+          "mobile",
+          "share",
+          "syncfile",
+          "syncweb",
+          "tab",
+          "tabFile",
+          "voice"
+        ],
+        "companion": [
+          "live"
+        ],
+        "data": [
+          "accessibility",
+          "apple",
+          "bank",
+          "conflict",
+          "data",
+          "drafts",
+          "files",
+          "http",
+          "journey",
+          "layout",
+          "liveAI",
+          "mobile",
+          "share",
+          "syncfile",
+          "syncweb",
+          "tab",
+          "tabFile",
+          "voice"
+        ],
+        "detail": [
+          "coaching",
+          "http",
+          "journey"
+        ],
+        "disable-ai": [
+          "apple",
+          "systemApis"
+        ],
+        "draft": [
+          "persistence"
+        ],
+        "drop-draft": [
+          "drafts"
+        ],
+        "drop-recovery": [
+          "drafts"
+        ],
+        "edit-answer": [
+          "http",
+          "journey"
+        ],
+        "edit-q": [
+          "bank"
+        ],
+        "erase": [
+          "data"
+        ],
+        "feedback": [
+          "accessibility",
+          "apple",
+          "coaching",
+          "contrast",
+          "http",
+          "journey",
+          "layout",
+          "mobile",
+          "print"
+        ],
+        "finish": [
+          "accessibility",
+          "coaching",
+          "http",
+          "journey",
+          "keyboard",
+          "layout",
+          "live",
+          "mobile"
+        ],
+        "first": [
+          "http",
+          "journey"
+        ],
+        "focus-practice": [
+          "coaching"
+        ],
+        "follow": [
+          "apple",
+          "http",
+          "journey"
+        ],
+        "follow-ai": [
+          "apple"
+        ],
+        "generate-q": [
+          "apple"
+        ],
+        "go": [
+          "accessibility",
+          "apple",
+          "bank",
+          "coaching",
+          "contrast",
+          "data",
+          "examples",
+          "http",
+          "journey",
+          "keyboard",
+          "layout",
+          "live",
+          "liveAI",
+          "memoryOnly",
+          "mic",
+          "mobile",
+          "share",
+          "syncfile",
+          "syncweb",
+          "tab",
+          "tabFile",
+          "voice"
+        ],
+        "guard-no": [
+          "bank",
+          "data",
+          "drafts",
+          "files",
+          "http",
+          "journey",
+          "mobile",
+          "profiles"
+        ],
+        "guard-yes": [
+          "accessibility",
+          "bank",
+          "coaching",
+          "data",
+          "drafts",
+          "http",
+          "journey",
+          "layout",
+          "live",
+          "mobile",
+          "profiles",
+          "syncfile",
+          "syncweb"
+        ],
+        "help": [
+          "accessibility",
+          "keyboard",
+          "layout"
+        ],
+        "install-ai": [
+          "systemApis"
+        ],
+        "listen": [
+          "accessibility",
+          "layout",
+          "liveAI",
+          "mic",
+          "share",
+          "tab",
+          "tabFile",
+          "voice"
+        ],
+        "live-next": [
+          "live",
+          "mobile",
+          "share"
+        ],
+        "live-start": [
+          "accessibility",
+          "apple",
+          "coaching",
+          "examples",
+          "layout",
+          "live",
+          "liveAI",
+          "mobile",
+          "share",
+          "tab",
+          "tabFile"
+        ],
+        "match": [
+          "accessibility",
+          "layout",
+          "mobile"
+        ],
+        "menu": [
+          "mobile"
+        ],
+        "mix": [
+          "keyboard"
+        ],
+        "new-q": [
+          "apple",
+          "bank",
+          "data",
+          "syncfile",
+          "syncweb"
+        ],
+        "next": [
+          "coaching",
+          "http",
+          "journey",
+          "mobile",
+          "print"
+        ],
+        "only": [
+          "bank",
+          "data"
+        ],
+        "pause": [
+          "conflict",
+          "http",
+          "journey",
+          "mobile"
+        ],
+        "print": [
+          "print"
+        ],
+        "profile-delete": [
+          "mobile"
+        ],
+        "profile-demo": [
+          "data"
+        ],
+        "profile-edit": [
+          "files",
+          "profiles",
+          "syncfile",
+          "syncweb"
+        ],
+        "profile-new": [
+          "accessibility",
+          "data",
+          "drafts",
+          "files",
+          "http",
+          "journey",
+          "layout",
+          "mobile",
+          "persistence",
+          "print",
+          "profiles",
+          "syncfile",
+          "syncweb"
+        ],
+        "profile-save": [
+          "data",
+          "files",
+          "http",
+          "journey",
+          "mobile",
+          "persistence",
+          "print",
+          "profiles",
+          "syncfile",
+          "syncweb"
+        ],
+        "profile-use": [
+          "profiles",
+          "syncfile",
+          "syncweb"
+        ],
+        "profiles": [
+          "mobile"
+        ],
+        "q-delete": [
+          "bank"
+        ],
+        "q-save": [
+          "apple",
+          "bank",
+          "data",
+          "syncfile",
+          "syncweb"
+        ],
+        "read": [
+          "systemApis"
+        ],
+        "read-file": [
+          "files"
+        ],
+        "recover": [
+          "drafts",
+          "persistence"
+        ],
+        "redo": [
+          "live"
+        ],
+        "rehearse": [
+          "http",
+          "journey"
+        ],
+        "report-md": [
+          "coaching",
+          "http",
+          "journey"
+        ],
+        "report-text": [
+          "http",
+          "journey",
+          "live"
+        ],
+        "rescue": [
+          "drafts",
+          "persistence"
+        ],
+        "reset-track": [
+          "keyboard"
+        ],
+        "resolve": [
+          "conflict"
+        ],
+        "restore": [
+          "data"
+        ],
+        "resume": [
+          "conflict",
+          "http",
+          "journey",
+          "live",
+          "memoryOnly",
+          "persistence",
+          "systemApis"
+        ],
+        "review-ai": [
+          "apple"
+        ],
+        "save-question": [
+          "live",
+          "mobile"
+        ],
+        "session-delete": [
+          "coaching",
+          "http",
+          "journey"
+        ],
+        "set-pack": [
+          "liveAI",
+          "mic",
+          "share",
+          "tab",
+          "tabFile",
+          "voice"
+        ],
+        "skill-practice": [
+          "layout",
+          "mobile"
+        ],
+        "skill-round": [
+          "mobile"
+        ],
+        "skip": [
+          "coaching",
+          "http",
+          "journey"
+        ],
+        "sound": [
+          "accessibility",
+          "apple",
+          "keyboard",
+          "layout",
+          "liveAI",
+          "mic",
+          "share",
+          "systemApis",
+          "tab",
+          "tabFile",
+          "voice"
+        ],
+        "star": [
+          "bank",
+          "data",
+          "http",
+          "journey",
+          "keyboard"
+        ],
+        "start": [
+          "accessibility",
+          "apple",
+          "coaching",
+          "conflict",
+          "contrast",
+          "drafts",
+          "http",
+          "journey",
+          "keyboard",
+          "memoryOnly",
+          "mic",
+          "persistence",
+          "print",
+          "systemApis",
+          "voice"
+        ],
+        "stop-ai": [
+          "systemApis"
+        ],
+        "stop-mic": [
+          "mic"
+        ],
+        "suggest-ai": [
+          "apple",
+          "systemApis"
+        ],
+        "to-guide": [
+          "mobile"
+        ],
+        "to-input": [
+          "mobile"
+        ]
+      }
+    },
+    "Vollversion": {
+      "bytes": 123114391,
+      "sha256": "c51b5e116fe6cb43986e75448d4e4a8b0d85b51d35c6424e3974065ddbf022a4",
+      "browser": {
+        "chromium": "159.0.8154.113",
+        "webkit": "27.2",
+        "firefox": "162.0.1"
+      },
+      "fälle": 77,
+      "prüfungen": 842,
+      "aktionen": 76,
+      "gemesseneKlicks": 1522,
+      "darstellung": {
+        "chromium": {
+          "axe": "4.14.1",
+          "axeZustände": 16,
+          "axeHinweise": {
+            "color-contrast": 4
+          },
+          "ansichten": 266,
+          "farbpaare": 42,
+          "basisMinimum": 5.798,
+          "seiten": 3,
+          "wellenkarten": 32,
+          "textfragmente": 156,
+          "kontrastMinimum": 4.848
+        },
+        "webkit": {
+          "axe": "4.14.1",
+          "axeZustände": 16,
+          "axeHinweise": {
+            "color-contrast": 4
+          },
+          "ansichten": 266,
+          "farbpaare": 41,
+          "basisMinimum": 5.798,
+          "wellenkarten": 32,
+          "textfragmente": 156,
+          "kontrastMinimum": 5.063
+        },
+        "firefox": {
+          "axe": "4.14.1",
+          "axeZustände": 16,
+          "axeHinweise": {
+            "color-contrast": 4
+          },
+          "ansichten": 266,
+          "farbpaare": 43,
+          "basisMinimum": 5.798,
+          "wellenkarten": 32,
+          "textfragmente": 156,
+          "kontrastMinimum": 5.649
+        }
+      },
+      "fallmatrix": {
+        "accessibility": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 2,
+            "klicks": 15
+          },
+          "webkit": {
+            "art": "file",
+            "prüfungen": 2,
+            "klicks": 15
+          },
+          "firefox": {
+            "art": "file",
+            "prüfungen": 2,
+            "klicks": 15
+          }
+        },
+        "apple": {
+          "chromium": {
+            "art": "http",
+            "prüfungen": 12,
+            "klicks": 20
+          },
+          "webkit": {
+            "art": "http",
+            "prüfungen": 12,
+            "klicks": 20
+          },
+          "firefox": {
+            "art": "http",
+            "prüfungen": 12,
+            "klicks": 20
+          }
+        },
+        "bank": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 12,
+            "klicks": 25
+          },
+          "webkit": {
+            "art": "file",
+            "prüfungen": 12,
+            "klicks": 25
+          },
+          "firefox": {
+            "art": "file",
+            "prüfungen": 12,
+            "klicks": 25
+          }
+        },
+        "coaching": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 16,
+            "klicks": 21
+          },
+          "webkit": {
+            "art": "file",
+            "prüfungen": 16,
+            "klicks": 21
+          },
+          "firefox": {
+            "art": "file",
+            "prüfungen": 16,
+            "klicks": 21
+          }
+        },
+        "conflict": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 9,
+            "klicks": 13
+          },
+          "webkit": {
+            "art": "file",
+            "prüfungen": 9,
+            "klicks": 13
+          },
+          "firefox": {
+            "art": "file",
+            "prüfungen": 9,
+            "klicks": 13
+          }
+        },
+        "contrast": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 3,
+            "klicks": 3
+          },
+          "webkit": {
+            "art": "file",
+            "prüfungen": 3,
+            "klicks": 3
+          },
+          "firefox": {
+            "art": "file",
+            "prüfungen": 3,
+            "klicks": 3
+          }
+        },
+        "data": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 12,
+            "klicks": 26
+          },
+          "webkit": {
+            "art": "file",
+            "prüfungen": 12,
+            "klicks": 26
+          },
+          "firefox": {
+            "art": "file",
+            "prüfungen": 12,
+            "klicks": 26
+          }
+        },
+        "drafts": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 5,
+            "klicks": 15
+          },
+          "webkit": {
+            "art": "file",
+            "prüfungen": 3,
+            "klicks": 7
+          },
+          "firefox": {
+            "art": "file",
+            "prüfungen": 3,
+            "klicks": 7
+          }
+        },
+        "examples": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 2,
+            "klicks": 3
+          },
+          "webkit": {
+            "art": "file",
+            "prüfungen": 2,
+            "klicks": 3
+          },
+          "firefox": {
+            "art": "file",
+            "prüfungen": 2,
+            "klicks": 3
+          }
+        },
+        "files": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 8,
+            "klicks": 14
+          },
+          "webkit": {
+            "art": "file",
+            "prüfungen": 8,
+            "klicks": 14
+          },
+          "firefox": {
+            "art": "file",
+            "prüfungen": 8,
+            "klicks": 14
+          }
+        },
+        "http": {
+          "chromium": {
+            "art": "http",
+            "prüfungen": 31,
+            "klicks": 35
+          },
+          "webkit": {
+            "art": "http",
+            "prüfungen": 31,
+            "klicks": 35
+          },
+          "firefox": {
+            "art": "http",
+            "prüfungen": 31,
+            "klicks": 35
+          }
+        },
+        "journey": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 31,
+            "klicks": 35
+          },
+          "webkit": {
+            "art": "file",
+            "prüfungen": 31,
+            "klicks": 35
+          },
+          "firefox": {
+            "art": "file",
+            "prüfungen": 31,
+            "klicks": 35
+          }
+        },
+        "keyboard": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 29,
+            "klicks": 17
+          },
+          "webkit": {
+            "art": "file",
+            "prüfungen": 29,
+            "klicks": 17
+          },
+          "firefox": {
+            "art": "file",
+            "prüfungen": 29,
+            "klicks": 17
+          }
+        },
+        "layout": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 6,
+            "klicks": 16
+          },
+          "webkit": {
+            "art": "file",
+            "prüfungen": 6,
+            "klicks": 16
+          },
+          "firefox": {
+            "art": "file",
+            "prüfungen": 6,
+            "klicks": 16
+          }
+        },
+        "live": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 11,
+            "klicks": 13
+          },
+          "webkit": {
+            "art": "file",
+            "prüfungen": 11,
+            "klicks": 13
+          },
+          "firefox": {
+            "art": "file",
+            "prüfungen": 11,
+            "klicks": 13
+          }
+        },
+        "liveAI": {
+          "chromium": {
+            "art": "http",
+            "prüfungen": 9,
+            "klicks": 13
+          }
+        },
+        "memoryOnly": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 3,
+            "klicks": 4
+          },
+          "webkit": {
+            "art": "file",
+            "prüfungen": 3,
+            "klicks": 4
+          },
+          "firefox": {
+            "art": "file",
+            "prüfungen": 3,
+            "klicks": 4
+          }
+        },
+        "mic": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 7,
+            "klicks": 9
+          }
+        },
+        "mobile": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 34,
+            "klicks": 112
+          },
+          "webkit": {
+            "art": "file",
+            "prüfungen": 34,
+            "klicks": 112
+          },
+          "firefox": {
+            "art": "file",
+            "prüfungen": 34,
+            "klicks": 112
+          }
+        },
+        "persistence": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 4,
+            "klicks": 7
+          },
+          "webkit": {
+            "art": "file",
+            "prüfungen": 3,
+            "klicks": 8
+          },
+          "firefox": {
+            "art": "file",
+            "prüfungen": 3,
+            "klicks": 8
+          }
+        },
+        "print": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 8,
+            "klicks": 6
+          },
+          "webkit": {
+            "art": "file",
+            "prüfungen": 6,
+            "klicks": 6
+          },
+          "firefox": {
+            "art": "file",
+            "prüfungen": 6,
+            "klicks": 6
+          }
+        },
+        "profiles": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 5,
+            "klicks": 11
+          },
+          "webkit": {
+            "art": "file",
+            "prüfungen": 5,
+            "klicks": 11
+          },
+          "firefox": {
+            "art": "file",
+            "prüfungen": 5,
+            "klicks": 11
+          }
+        },
+        "share": {
+          "chromium": {
+            "art": "http",
+            "prüfungen": 9,
+            "klicks": 16
+          }
+        },
+        "syncfile": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 7,
+            "klicks": 26
+          },
+          "webkit": {
+            "art": "file",
+            "prüfungen": 7,
+            "klicks": 26
+          },
+          "firefox": {
+            "art": "file",
+            "prüfungen": 7,
+            "klicks": 26
+          }
+        },
+        "syncweb": {
+          "chromium": {
+            "art": "http",
+            "prüfungen": 7,
+            "klicks": 26
+          },
+          "webkit": {
+            "art": "http",
+            "prüfungen": 7,
+            "klicks": 26
+          },
+          "firefox": {
+            "art": "http",
+            "prüfungen": 7,
+            "klicks": 26
+          }
+        },
+        "systemApis": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 10,
+            "klicks": 14
+          },
+          "webkit": {
+            "art": "file",
+            "prüfungen": 10,
+            "klicks": 14
+          },
+          "firefox": {
+            "art": "file",
+            "prüfungen": 10,
+            "klicks": 14
+          }
+        },
+        "tab": {
+          "chromium": {
+            "art": "http",
+            "prüfungen": 7,
+            "klicks": 11
+          }
+        },
+        "tabFile": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 7,
+            "klicks": 11
+          }
+        },
+        "voice": {
+          "chromium": {
+            "art": "file",
+            "prüfungen": 4,
+            "klicks": 15
+          },
+          "webkit": {
+            "art": "file",
+            "prüfungen": 4,
+            "klicks": 15
+          },
+          "firefox": {
+            "art": "file",
+            "prüfungen": 4,
+            "klicks": 15
+          }
+        }
+      },
+      "aktionenInFällen": {
+        "activate-browser": [
+          "systemApis"
+        ],
+        "activate-mac": [
+          "apple",
+          "liveAI"
+        ],
+        "backup": [
+          "apple",
+          "bank",
+          "conflict",
+          "data",
+          "drafts",
+          "files",
+          "http",
+          "journey",
+          "liveAI",
+          "memoryOnly",
+          "mobile",
+          "share",
+          "syncfile",
+          "syncweb",
+          "tab",
+          "tabFile",
+          "voice"
+        ],
+        "browser": [
+          "accessibility",
+          "keyboard",
+          "layout"
+        ],
+        "capture": [
+          "liveAI",
+          "mic",
+          "share",
+          "tab",
+          "tabFile",
+          "voice"
+        ],
+        "clear-history": [
+          "http",
+          "journey"
+        ],
+        "clear-search": [
+          "bank"
+        ],
+        "close": [
+          "apple",
+          "bank",
+          "conflict",
+          "data",
+          "drafts",
+          "files",
+          "http",
+          "journey",
+          "liveAI",
+          "mic",
+          "mobile",
+          "share",
+          "syncfile",
+          "syncweb",
+          "tab",
+          "tabFile",
+          "voice"
+        ],
+        "companion": [
+          "live"
+        ],
+        "data": [
+          "accessibility",
+          "apple",
+          "bank",
+          "conflict",
+          "data",
+          "drafts",
+          "files",
+          "http",
+          "journey",
+          "layout",
+          "liveAI",
+          "mobile",
+          "share",
+          "syncfile",
+          "syncweb",
+          "tab",
+          "tabFile",
+          "voice"
+        ],
+        "detail": [
+          "coaching",
+          "http",
+          "journey"
+        ],
+        "disable-ai": [
+          "apple",
+          "systemApis"
+        ],
+        "draft": [
+          "persistence"
+        ],
+        "drop-draft": [
+          "drafts"
+        ],
+        "drop-recovery": [
+          "drafts"
+        ],
+        "edit-answer": [
+          "http",
+          "journey"
+        ],
+        "edit-q": [
+          "bank"
+        ],
+        "erase": [
+          "data"
+        ],
+        "feedback": [
+          "accessibility",
+          "apple",
+          "coaching",
+          "contrast",
+          "http",
+          "journey",
+          "layout",
+          "mobile",
+          "print"
+        ],
+        "finish": [
+          "accessibility",
+          "coaching",
+          "http",
+          "journey",
+          "keyboard",
+          "layout",
+          "live",
+          "mobile"
+        ],
+        "first": [
+          "http",
+          "journey"
+        ],
+        "focus-practice": [
+          "coaching"
+        ],
+        "follow": [
+          "apple",
+          "http",
+          "journey"
+        ],
+        "follow-ai": [
+          "apple"
+        ],
+        "generate-q": [
+          "apple"
+        ],
+        "go": [
+          "accessibility",
+          "apple",
+          "bank",
+          "coaching",
+          "contrast",
+          "data",
+          "examples",
+          "http",
+          "journey",
+          "keyboard",
+          "layout",
+          "live",
+          "liveAI",
+          "memoryOnly",
+          "mic",
+          "mobile",
+          "share",
+          "syncfile",
+          "syncweb",
+          "tab",
+          "tabFile",
+          "voice"
+        ],
+        "guard-no": [
+          "bank",
+          "data",
+          "drafts",
+          "files",
+          "http",
+          "journey",
+          "mobile",
+          "profiles"
+        ],
+        "guard-yes": [
+          "accessibility",
+          "bank",
+          "coaching",
+          "data",
+          "drafts",
+          "http",
+          "journey",
+          "layout",
+          "live",
+          "mobile",
+          "profiles",
+          "syncfile",
+          "syncweb"
+        ],
+        "help": [
+          "accessibility",
+          "keyboard",
+          "layout"
+        ],
+        "install-ai": [
+          "systemApis"
+        ],
+        "listen": [
+          "accessibility",
+          "layout",
+          "liveAI",
+          "mic",
+          "share",
+          "tab",
+          "tabFile",
+          "voice"
+        ],
+        "live-next": [
+          "live",
+          "mobile",
+          "share"
+        ],
+        "live-start": [
+          "accessibility",
+          "apple",
+          "coaching",
+          "examples",
+          "layout",
+          "live",
+          "liveAI",
+          "mobile",
+          "share",
+          "tab",
+          "tabFile"
+        ],
+        "match": [
+          "accessibility",
+          "layout",
+          "mobile"
+        ],
+        "menu": [
+          "mobile"
+        ],
+        "mix": [
+          "keyboard"
+        ],
+        "new-q": [
+          "apple",
+          "bank",
+          "data",
+          "syncfile",
+          "syncweb"
+        ],
+        "next": [
+          "coaching",
+          "http",
+          "journey",
+          "mobile",
+          "print"
+        ],
+        "only": [
+          "bank",
+          "data"
+        ],
+        "pause": [
+          "conflict",
+          "http",
+          "journey",
+          "mobile"
+        ],
+        "print": [
+          "print"
+        ],
+        "profile-delete": [
+          "mobile"
+        ],
+        "profile-demo": [
+          "data"
+        ],
+        "profile-edit": [
+          "files",
+          "profiles",
+          "syncfile",
+          "syncweb"
+        ],
+        "profile-new": [
+          "accessibility",
+          "data",
+          "drafts",
+          "files",
+          "http",
+          "journey",
+          "layout",
+          "mobile",
+          "persistence",
+          "print",
+          "profiles",
+          "syncfile",
+          "syncweb"
+        ],
+        "profile-save": [
+          "data",
+          "files",
+          "http",
+          "journey",
+          "mobile",
+          "persistence",
+          "print",
+          "profiles",
+          "syncfile",
+          "syncweb"
+        ],
+        "profile-use": [
+          "profiles",
+          "syncfile",
+          "syncweb"
+        ],
+        "profiles": [
+          "mobile"
+        ],
+        "q-delete": [
+          "bank"
+        ],
+        "q-save": [
+          "apple",
+          "bank",
+          "data",
+          "syncfile",
+          "syncweb"
+        ],
+        "read": [
+          "systemApis"
+        ],
+        "read-file": [
+          "files"
+        ],
+        "recover": [
+          "drafts",
+          "persistence"
+        ],
+        "redo": [
+          "live"
+        ],
+        "rehearse": [
+          "http",
+          "journey"
+        ],
+        "report-md": [
+          "coaching",
+          "http",
+          "journey"
+        ],
+        "report-text": [
+          "http",
+          "journey",
+          "live"
+        ],
+        "rescue": [
+          "drafts",
+          "persistence"
+        ],
+        "reset-track": [
+          "keyboard"
+        ],
+        "resolve": [
+          "conflict"
+        ],
+        "restore": [
+          "data"
+        ],
+        "resume": [
+          "conflict",
+          "http",
+          "journey",
+          "live",
+          "memoryOnly",
+          "persistence",
+          "systemApis"
+        ],
+        "review-ai": [
+          "apple"
+        ],
+        "save-question": [
+          "live",
+          "mobile"
+        ],
+        "session-delete": [
+          "coaching",
+          "http",
+          "journey"
+        ],
+        "skill-practice": [
+          "layout",
+          "mobile"
+        ],
+        "skill-round": [
+          "mobile"
+        ],
+        "skip": [
+          "coaching",
+          "http",
+          "journey"
+        ],
+        "sound": [
+          "accessibility",
+          "apple",
+          "keyboard",
+          "layout",
+          "liveAI",
+          "mic",
+          "share",
+          "systemApis",
+          "tab",
+          "tabFile",
+          "voice"
+        ],
+        "star": [
+          "bank",
+          "data",
+          "http",
+          "journey",
+          "keyboard"
+        ],
+        "start": [
+          "accessibility",
+          "apple",
+          "coaching",
+          "conflict",
+          "contrast",
+          "drafts",
+          "http",
+          "journey",
+          "keyboard",
+          "memoryOnly",
+          "mic",
+          "persistence",
+          "print",
+          "systemApis",
+          "voice"
+        ],
+        "stop-ai": [
+          "systemApis"
+        ],
+        "stop-mic": [
+          "mic"
+        ],
+        "suggest-ai": [
+          "apple",
+          "systemApis"
+        ],
+        "to-guide": [
+          "mobile"
+        ],
+        "to-input": [
+          "mobile"
+        ]
+      }
+    }
+  }
+}
